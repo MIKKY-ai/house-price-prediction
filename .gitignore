@@ -1,0 +1,10 @@
+data/*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+venv/
+.venv/
+*.pkl
